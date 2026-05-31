@@ -1,0 +1,10 @@
+{
+  "name": "withvibe-skills",
+  "description": "Skills for WithVibe (https://withvibe.dev): a user-facing installer that walks people through `npm i -g withvibe` and `withvibe init`, and a plugin-creator that helps build WithVibe plugins (manifest.yaml + Dockerfile + MCP/UI/storage scaffolding).",
+  "author": {
+    "name": "WithVibe",
+    "url": "https://withvibe.dev"
+  },
+  "homepage": "https://github.com/withvibe/withvibe-skills",
+  "license": "Apache-2.0"
+}
