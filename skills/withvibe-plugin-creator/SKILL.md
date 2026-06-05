@@ -7,7 +7,7 @@ description: Help a developer build a new WithVibe plugin from scratch — manif
 
 You're helping a developer create a new WithVibe plugin. A WithVibe plugin is **a single Docker container** the platform spawns according to a `manifest.yaml`. The container exposes HTTP endpoints for health, optional UI, and optional MCP tools the AI orchestrator can call.
 
-The reference implementation is the [roadmap plugin](https://github.com/withvibe/withvibe/tree/main/plugins/roadmap) — read it before doing anything bespoke. It's ~250 lines and exercises every plugin surface (env scope, shared-postgres, htmx UI, MCP).
+The reference implementation is the [withvibe-roadmap plugin](https://github.com/withvibe/withvibe-roadmap) — read it before doing anything bespoke. It's ~250 lines and exercises every plugin surface (env scope, shared-postgres, htmx UI, MCP).
 
 Your job: ask just enough questions to lock the shape, scaffold the files, build the image, and walk the user through installing it.
 
@@ -364,10 +364,10 @@ For now, plugins are distributed by sharing the image (push to GHCR / Docker Hub
 
 ## When to consult the reference
 
-If anything in this skill conflicts with what you find in `plugins/roadmap`, **trust the reference**. It's the working, in-production implementation. Read these files in order when stuck:
+If anything in this skill conflicts with what you find in [withvibe-roadmap](https://github.com/withvibe/withvibe-roadmap), **trust the reference**. It's the working, in-production implementation. Read these files in order when stuck:
 
-1. `plugins/roadmap/manifest.yaml` — minimal valid manifest.
-2. `plugins/roadmap/server.js` — the exact HTTP wiring above.
-3. `plugins/roadmap/mcp.js` — full MCP tool registration pattern.
-4. `plugins/roadmap/db.js` — search_path pattern + schema init.
-5. `plugins/roadmap/Dockerfile` — multi-stage + npm-stripping.
+1. [`manifest.yaml`](https://github.com/withvibe/withvibe-roadmap/blob/main/manifest.yaml) — minimal valid manifest.
+2. [`server.js`](https://github.com/withvibe/withvibe-roadmap/blob/main/server.js) — the exact HTTP wiring above.
+3. [`mcp.js`](https://github.com/withvibe/withvibe-roadmap/blob/main/mcp.js) — full MCP tool registration pattern.
+4. [`db.js`](https://github.com/withvibe/withvibe-roadmap/blob/main/db.js) — search_path pattern + schema init.
+5. [`Dockerfile`](https://github.com/withvibe/withvibe-roadmap/blob/main/Dockerfile) — multi-stage + npm-stripping.
