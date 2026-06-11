@@ -57,5 +57,5 @@ the model can judge edge cases.
 [Apache License 2.0](LICENSE) — see [NOTICE](NOTICE) for attribution.
 
 Related WithVibe repos:
-- [withvibe/withvibe](https://github.com/withvibe/withvibe) — the server stack (source-available, Elastic 2.0).
+- [withvibe/withvibe](https://github.com/withvibe/withvibe) — the server stack (open source, AGPL-3.0).
 - [withvibe/withvibe-cli](https://github.com/withvibe/withvibe-cli) — the installer CLI (Apache 2.0).
