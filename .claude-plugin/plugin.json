@@ -1,6 +1,6 @@
 {
   "name": "withvibe-skills",
-  "description": "Skills for WithVibe (https://withvibe.dev): a user-facing installer that walks people through `npm i -g withvibe` and `withvibe init`, and a plugin-creator that helps build WithVibe plugins (manifest.yaml + Dockerfile + MCP/UI/storage scaffolding).",
+  "description": "Skills for WithVibe (https://withvibe.dev): a user-facing installer that walks people through `npm i -g withvibe` and `withvibe init`, a plugin-creator that helps build WithVibe plugins (manifest.yaml + Dockerfile + MCP/UI/storage scaffolding), and a backward-compatibility check for people working on WithVibe itself.",
   "author": {
     "name": "WithVibe",
     "url": "https://withvibe.dev"

@@ -7,6 +7,7 @@ Code plugin.
 | --- | --- |
 | [`install-withvibe`](skills/install-withvibe/SKILL.md) | Walks a first-time user through installing the WithVibe stack on their laptop or server. |
 | [`withvibe-plugin-creator`](skills/withvibe-plugin-creator/SKILL.md) | Helps a developer scaffold and ship a new WithVibe plugin (manifest, Dockerfile, HTTP server with health/UI/MCP). |
+| [`verify-backward-compatibility`](skills/verify-backward-compatibility/SKILL.md) | For people working **on** WithVibe: checks a change set for anything that breaks an existing install, an old CLI, or a published plugin. |
 
 ## Install
 
@@ -32,6 +33,7 @@ triggered automatically by relevant user prompts (e.g. "install withvibe",
 git clone https://github.com/withvibe/withvibe-skills.git
 ln -s "$PWD/withvibe-skills/skills/install-withvibe" ~/.claude/skills/install-withvibe
 ln -s "$PWD/withvibe-skills/skills/withvibe-plugin-creator" ~/.claude/skills/withvibe-plugin-creator
+ln -s "$PWD/withvibe-skills/skills/verify-backward-compatibility" ~/.claude/skills/verify-backward-compatibility
 ```
 
 Then restart Claude Code; the skills appear in the available-skills list.
